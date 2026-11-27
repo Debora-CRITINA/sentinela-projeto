@@ -1,7 +1,7 @@
 
 body{
   font-family: Arial;
-  background:#eef2f5;
+  background:#eaf0f5;
   margin:0;
 }
 
@@ -9,10 +9,10 @@ body{
   width:90%;
   max-width:900px;
   margin:20px auto;
-  background:#ffffff;
+  background:#fffdf9;
   padding:20px;
   border-radius:12px;
-  box-shadow:0 5px 20px rgba(44,62,80,0.08);
+  box-shadow:0 5px 20px rgba(42,65,85,0.10);
 }
 
 input,
@@ -23,7 +23,7 @@ button{
   padding:12px;
   margin-top:10px;
   border-radius:8px;
-  border:1px solid #cbd5df;
+  border:1px solid #cbd7e1;
   font-size:16px;
 }
 
@@ -33,42 +33,42 @@ textarea{
 }
 
 button{
-  background:#54758f;
+  background:#416783;
   color:white;
   border:none;
   cursor:pointer;
 }
 
 button:hover{
-  background:#3f6079;
+  background:#304f69;
 }
 
 .card{
-  border:1px solid #dce3e9;
+  border:1px solid #dce3e8;
   padding:15px;
   margin:15px 0;
   border-radius:10px;
-  background:#ffffff;
-  box-shadow:0 2px 8px rgba(44,62,80,0.06);
+  background:#fffdf9;
+  box-shadow:0 2px 8px rgba(42,65,85,0.07);
 }
 
 .verde{
-  background:#dcebe3;
-  color:#37634b;
+  background:#dce9e1;
+  color:#365b49;
   padding:5px 10px;
   border-radius:6px;
 }
 
 .amarelo{
-  background:#f3edda;
-  color:#806b32;
+  background:#eee5d2;
+  color:#78613c;
   padding:5px 10px;
   border-radius:6px;
 }
 
 .vermelho{
-  background:#f1dddd;
-  color:#914b4b;
+  background:#eadada;
+  color:#874d50;
   padding:5px 10px;
   border-radius:6px;
 }
