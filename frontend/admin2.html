@@ -4,13 +4,103 @@
 <head>
   <meta charset="UTF-8">
   <title>Admin - Cadastro Simples</title>
-  <link rel="stylesheet" href="css/style.css">
   <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: #fdfbf7;
+      color: #334155;
+      padding: 20px;
+    }
+
+    .container {
+      max-width: 600px;
+      margin: 40px auto;
+      background: #ffffff;
+      padding: 30px;
+      border-radius: 12px;
+      border: 1px solid #e2e8f0;
+      box-shadow: 0 6px 18px rgba(15, 23, 42, 0.08);
+    }
+
+    a {
+      text-decoration: none;
+      color: #1d4ed8;
+      font-size: 14px;
+      display: inline-block;
+      font-weight: 500;
+      transition: color 0.2s;
+    }
+
+    a:hover {
+      color: #1e3a8a;
+      text-decoration: underline;
+    }
+
+    h2 {
+      color: #0f172a;
+      font-size: 22px;
+      margin-bottom: 20px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    h3 {
+      color: #0f172a;
+      font-size: 18px;
+      margin-bottom: 12px;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    input, select {
+      width: 100%;
+      padding: 12px 14px;
+      border: 1.5px solid #e2e8f0;
+      border-radius: 8px;
+      font-size: 14px;
+      background: #ffffff;
+      color: #0f172a;
+      font-family: inherit;
+      transition: all 0.2s;
+    }
+
+    input:focus, select:focus {
+      outline: none;
+      border-color: #1d4ed8;
+      box-shadow: 0 0 0 3px rgba(29, 78, 216, 0.13);
+    }
+
+    button[type="submit"] {
+      width: 100%;
+      padding: 13px;
+      background: #1d4ed8;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-size: 15px;
+      font-weight: 600;
+      cursor: pointer;
+      box-shadow: 0 4px 12px rgba(29, 78, 216, 0.2);
+      transition: all 0.2s;
+    }
+
+    button[type="submit"]:hover {
+      background: #1e3a8a;
+      transform: translateY(-1px);
+    }
+
     .btn-almoxarifado {
       width: auto;
       margin-top: 0;
       padding: 10px 18px;
-      background: #7c3aed;
+      background: #0284c7;
       color: white;
       border: none;
       border-radius: 8px;
@@ -20,15 +110,30 @@
       display: inline-flex;
       align-items: center;
       gap: 8px;
-      box-shadow: 0 2px 6px rgba(124, 58, 237, 0.3);
+      box-shadow: 0 2px 6px rgba(2, 132, 199, 0.3);
       transition: background 0.2s, transform 0.1s;
     }
     .btn-almoxarifado:hover {
-      background: #6d28d9;
+      background: #0369a1;
       transform: translateY(-1px);
     }
     .btn-almoxarifado:active {
       transform: translateY(0);
+    }
+
+    .card {
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 8px;
+      padding: 12px 16px;
+      margin-bottom: 10px;
+      font-size: 14px;
+      color: #334155;
+      box-shadow: 0 2px 4px rgba(15, 23, 42, 0.02);
+    }
+
+    .card b {
+      color: #0f172a;
     }
   </style>
 </head>
@@ -37,9 +142,7 @@
 
   <div class="container">
     <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; flex-wrap: wrap; gap: 10px;">
-      <a href="index.html" style="text-decoration:none;
-     color:#3498db;
-    font-size:14px; display:inline-block;">← Voltar para o Login</a>
+      <a href="index.html">← Voltar para o Login</a>
 
       <button type="button" class="btn-almoxarifado" onclick="window.location.href='almoxarifado.html'">
         📦 Acessar Almoxarifado
@@ -49,11 +152,8 @@
     <h2>👤 Cadastrar Usuário</h2>
 
     <form id="formUsuario">
-      <input type="text" id="usuario" placeholder="Nome
-    de Usuário
-     (Login)" required>
+      <input type="text" id="usuario" placeholder="Nome de Usuário (Login)" required>
       <input type="password" id="senha" placeholder="Senha" required>
-
 
       <select id="tipo" required>
         <option value="">Selecione o Setor</option>
@@ -66,8 +166,7 @@
       <button type="submit">Cadastrar Usuário</button>
     </form>
 
-    <hr style="margin: 25px 0; border: none; border-top:
-   1px solid #ccc;">
+    <hr style="margin: 25px 0; border: none; border-top: 1px solid #e2e8f0;">
 
     <h3>📋 Usuários Cadastrados</h3>
     <div id="listaUsuarios"></div>
@@ -106,10 +205,8 @@
       fetch("/usuarios")
         .then(res => res.json())
         .then(usuarios => {
-          const div = document.getElementById
-            ("listaUsuarios");
+          const div = document.getElementById("listaUsuarios");
           div.innerHTML = "";
-
 
           usuarios.forEach(u => {
             div.innerHTML += `
