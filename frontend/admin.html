@@ -49,7 +49,7 @@
       position: sticky;
       top: 0;
       z-index: 50;
-      border-bottom: 3px solid #fef3c7;
+      border-bottom: 3px solid #bfdbfe;
     }
 
     .nav-brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--white); }
@@ -71,7 +71,7 @@
 
     .container { max-width: 1280px; width: 94%; margin: 24px auto 40px; flex: 1; }
     .quick-access-panel {
-      background: var(--white); border: 1px solid #fef3c7; border-radius: var(--radius);
+      background: var(--white); border: 1px solid #bfdbfe; border-radius: var(--radius);
       padding: 16px 20px; margin-bottom: 24px; box-shadow: var(--shadow-sm);
     }
     .quick-access-title {
@@ -102,7 +102,7 @@
       box-shadow: var(--shadow-sm); overflow: hidden;
     }
     .card-header {
-      padding: 18px 22px; border-bottom: 1px solid var(--slate-200); background: #fefce8;
+      padding: 18px 22px; border-bottom: 1px solid var(--slate-200); background: #eff6ff;
       display: flex; justify-content: space-between; align-items: center;
     }
     .card-header h2 { font-size: 16px; font-weight: 700; color: var(--dark); display: flex; align-items: center; gap: 8px; }
@@ -125,7 +125,7 @@
     }
     .btn-toggle-pass:hover { color: var(--dark); }
     .sector-preview-box {
-      margin-top: 8px; padding: 10px 14px; background: #fefce8; border: 1px solid #fef08a;
+      margin-top: 8px; padding: 10px 14px; background: #eff6ff; border: 1px solid #bfdbfe;
       border-radius: 8px; font-size: 12px; color: var(--slate-600); display: flex; align-items: center; gap: 8px;
     }
     .btn-submit {
@@ -145,18 +145,18 @@
     .table-responsive { overflow-x: auto; }
     .users-table { width: 100%; border-collapse: collapse; text-align: left; }
     .users-table th {
-      background: #fefce8; padding: 12px 14px; font-size: 12px; font-weight: 700;
+      background: #eff6ff; padding: 12px 14px; font-size: 12px; font-weight: 700;
       text-transform: uppercase; letter-spacing: 0.5px; color: var(--slate-600); border-bottom: 1.5px solid var(--slate-200);
     }
     .users-table td { padding: 14px; border-bottom: 1px solid var(--slate-100); font-size: 14px; vertical-align: middle; }
-    .users-table tr:hover td { background: #fefce8; }
+    .users-table tr:hover td { background: #f8fafc; }
     .user-profile { display: flex; align-items: center; gap: 12px; }
     .user-avatar {
       width: 36px; height: 36px; border-radius: 9px; background: linear-gradient(135deg, #3b82f6, #1d4ed8);
       color: var(--white); display: flex; align-items: center; justify-content: center;
       font-weight: 700; font-size: 14px; text-transform: uppercase;
     }
-    .user-avatar.admin-avatar { background: linear-gradient(135deg, #f59e0b, #d97706); }
+    .user-avatar.admin-avatar { background: linear-gradient(135deg, #2563eb, #1e40af); }
     .user-name { font-weight: 600; color: var(--dark); line-height: 1.2; }
     .user-handle { font-size: 12px; color: var(--slate-400); font-family: monospace; }
     .badge { display: inline-flex; align-items: center; gap: 5px; padding: 4px 10px; border-radius: 6px; font-size: 12px; font-weight: 600; }
@@ -165,7 +165,7 @@
     .badge-medico { background: #e0f2fe; color: #0369a1; }
     .badge-medicacoes { background: #f0fdf4; color: #15803d; }
     .badge-tv { background: #f3f4f6; color: #4b5563; }
-    .badge-admin { background: #fef3c7; color: #b45309; }
+    .badge-admin { background: #eff6ff; color: #1d4ed8; }
     .actions-cell { display: flex; gap: 6px; align-items: center; }
     .btn-action {
       background: #f8fafc; border: 1px solid var(--slate-200); color: var(--slate-700); padding: 6px 10px;
@@ -174,154 +174,4 @@
     }
     .btn-action:hover { background: #eff6ff; border-color: #bfdbfe; color: var(--primary-dark); }
     .btn-action-delete { background: #fef2f2; border-color: #fecaca; color: #b91c1c; }
-    .btn-action-delete:hover { background: #fee2e2; border-color: #fca5a5; color: #991b1b; }
-    .btn-action-delete:disabled { opacity: 0.4; cursor: not-allowed; background: var(--slate-100); border-color: var(--slate-200); color: var(--slate-400); }
-    .pass-reveal { font-family: monospace; font-size: 13px; color: var(--slate-700); background: #fefce8; padding: 4px 8px; border-radius: 4px; display: inline-flex; align-items: center; gap: 6px; }
-    .pass-masked { letter-spacing: 2px; }
-    .toast {
-      position: fixed; bottom: 24px; right: 24px; padding: 14px 20px; border-radius: 10px;
-      color: var(--white); font-size: 14px; font-weight: 500; box-shadow: var(--shadow-lg);
-      display: flex; align-items: center; gap: 10px; z-index: 1000; transform: translateY(100px);
-      opacity: 0; transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
-    }
-    .toast.show { transform: translateY(0); opacity: 1; }
-    .toast-success { background: #15803d; }
-    .toast-error { background: #b91c1c; }
-    .empty-state { text-align: center; padding: 40px 20px; color: var(--slate-400); }
-    .empty-state-icon { font-size: 40px; margin-bottom: 12px; }
-
-    .sector-chip[style] { background: #e0f2fe !important; color: #0369a1 !important; border-color: #bae6fd !important; }
-    @media (max-width: 760px) {
-      .navbar { padding: 14px 16px; align-items: flex-start; gap: 14px; flex-direction: column; }
-      .nav-actions { flex-wrap: wrap; }
-      .container { width: 94%; margin-top: 16px; }
-      .card-body { padding: 16px; }
-      .list-toolbar { flex-wrap: wrap; }
-      .list-toolbar .btn-action { white-space: nowrap; }
-      .card-body > div[style*="grid-template-columns"] { grid-template-columns: 1fr !important; }
-    }
-    @media (max-width: 480px) {
-      .nav-brand h1 { font-size: 16px; }
-      .quick-access-panel { padding: 14px; }
-      .sector-chip { padding: 7px 10px; font-size: 12px; }
-      .card-header { padding: 15px 16px; gap: 10px; flex-wrap: wrap; }
-      .actions-cell { flex-wrap: wrap; }
-    }
-  </style>
-</head>
-<body>
-
-  <!-- NAVBAR -->
-  <nav class="navbar">
-    <a href="#" class="nav-brand">
-      <div class="logo-icon">🏥</div>
-      <div>
-        <h1>Hospital Pro</h1>
-        <span>Painel Administrativo</span>
-      </div>
-    </a>
-    <div class="nav-actions">
-      <a href="index.html" class="btn-nav btn-nav-danger">🚪 Sair</a>
-    </div>
-  </nav>
-
-  <!-- CONTAINER PRINCIPAL -->
-  <div class="container">
-
-    <!-- PAINEL DE ACESSO RÁPIDO -->
-    <div class="quick-access-panel">
-      <div class="quick-access-title">⚡ Acesso Rápido aos Setores</div>
-      <div class="sector-chips">
-        <a href="atendimento.html" class="sector-chip chip-atendimento">📋 Atendimento</a>
-        <a href="triagem.html" class="sector-chip chip-triagem">🌡️ Triagem</a>
-        <a href="medico.html" class="sector-chip chip-medico">🩺 Médico</a>
-        <a href="medicacoes.html" class="sector-chip chip-medicacoes">💊 Medicações</a>
-        <a href="tv.html" class="sector-chip chip-tv">📺 Painel TV</a>
-      </div>
-    </div>
-
-    <!-- GRID DO DASHBOARD -->
-    <div class="dashboard-grid">
-
-      <!-- COLUNA ESQUERDA: CADASTRAR USUÁRIO -->
-      <div class="card">
-        <div class="card-header">
-          <h2>➕ Novo Usuário</h2>
-        </div>
-        <div class="card-body">
-          <form id="formCadastro">
-            <div class="form-group">
-              <label>Nome Completo</label>
-              <input type="text" id="nome" class="form-control" placeholder="Ex: Dr. Carlos Silva" required>
-            </div>
-            <div class="form-group">
-              <label>Nome de Usuário (Login)</label>
-              <input type="text" id="username" class="form-control" placeholder="carlos.silva" required>
-            </div>
-            <div class="form-group">
-              <label>Senha</label>
-              <div class="input-password-wrapper">
-                <input type="password" id="password" class="form-control" placeholder="Mínimo 6 caracteres" required>
-                <button type="button" class="btn-toggle-pass" id="btnTogglePass">👁️</button>
-              </div>
-            </div>
-            <div class="form-group">
-              <label>Setor de Acesso</label>
-              <select id="setor" class="form-control" required>
-                <option value="">Selecione o setor...</option>
-                <option value="atendimento">Atendimento</option>
-                <option value="triagem">Triagem</option>
-                <option value="medico">Médico</option>
-                <option value="medicacoes">Medicações</option>
-                <option value="tv">Painel TV</option>
-                <option value="admin">Administração</option>
-              </select>
-              <div class="sector-preview-box" id="sectorPreview" style="display:none;">
-                <span>ℹ️</span> <span id="previewText"></span>
-              </div>
-            </div>
-            <button type="submit" class="btn-submit" id="btnSubmit">Cadastrar Usuário</button>
-          </form>
-        </div>
-      </div>
-
-      <!-- COLUNA DIREITA: LISTA DE USUÁRIOS -->
-      <div class="card">
-        <div class="card-header">
-          <h2>👥 Usuários Cadastrados</h2>
-          <span class="count-badge" id="userCount">0 usuários</span>
-        </div>
-        <div class="card-body">
-          <div class="list-toolbar">
-            <input type="text" id="searchInput" class="search-input" placeholder="🔍 Pesquisar por nome ou login...">
-          </div>
-          <div class="table-responsive">
-            <table class="users-table">
-              <thead>
-                <tr>
-                  <th>Usuário</th>
-                  <th>Setor</th>
-                  <th>Senha</th>
-                  <th>Ações</th>
-                </tr>
-              </thead>
-              <tbody id="usersTableBody">
-                <!-- Preenchido via JavaScript -->
-              </tbody>
-            </table>
-          </div>
-          <div class="empty-state" id="emptyState" style="display: none;">
-            <div class="empty-state-icon">📂</div>
-            <p>Nenhum usuário encontrado.</p>
-          </div>
-        </div>
-      </div>
-
-    </div>
-  </div>
-
-  <!-- TOAST DE NOTIFICAÇÃO -->
-  <div class="toast" id="toast"></div>
-
-</body>
-</html>
+    .btn-action-delete:hover { background: #fee2e2; border-color: #fca5a5; color: #991b1b
