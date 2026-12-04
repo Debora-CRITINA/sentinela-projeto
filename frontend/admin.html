@@ -13,13 +13,13 @@
   <title>Hospital Pro - Gestão de Acessos & Usuários</title>
   <style>
     :root {
-      --primary: #2563eb;
-      --primary-dark: #1d4ed8;
-      --primary-light: #eff6ff;
-      --success: #10b981;
-      --warning: #f59e0b;
-      --danger: #ef4444;
-      --dark: #0f172a;
+      --primary: #0284c7;
+      --primary-dark: #0369a1;
+      --primary-light: #e0f2fe;
+      --success: #059669;
+      --warning: #d97706;
+      --danger: #dc2626;
+      --dark: #1e293b;
       --slate-800: #1e293b;
       --slate-700: #334155;
       --slate-600: #475569;
@@ -27,10 +27,12 @@
       --slate-200: #e2e8f0;
       --slate-100: #f1f5f9;
       --white: #ffffff;
+      --bg-cream: #fbf9f5;
+      --border-beige: #e9e4dc;
       --radius: 12px;
-      --shadow-sm: 0 1px 3px rgba(0,0,0,0.08);
-      --shadow-md: 0 4px 14px rgba(0,0,0,0.08);
-      --shadow-lg: 0 12px 30px rgba(0,0,0,0.12);
+      --shadow-sm: 0 1px 3px rgba(0,0,0,0.06);
+      --shadow-md: 0 4px 14px rgba(0,0,0,0.06);
+      --shadow-lg: 0 12px 30px rgba(0,0,0,0.1);
       --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
     }
 
@@ -42,7 +44,7 @@
 
     body {
       font-family: var(--font);
-      background: #f8fafc;
+      background: var(--bg-cream);
       color: var(--slate-700);
       min-height: 100vh;
       display: flex;
@@ -57,7 +59,7 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
-      box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+      box-shadow: 0 4px 20px rgba(0,0,0,0.1);
       position: sticky;
       top: 0;
       z-index: 50;
@@ -123,13 +125,13 @@
     }
 
     .btn-nav-danger {
-      background: rgba(239, 68, 68, 0.18);
-      border-color: rgba(239, 68, 68, 0.4);
+      background: rgba(220, 38, 38, 0.18);
+      border-color: rgba(220, 38, 38, 0.4);
       color: #fca5a5;
     }
 
     .btn-nav-danger:hover {
-      background: rgba(239, 68, 68, 0.35);
+      background: rgba(220, 38, 38, 0.35);
       color: #fee2e2;
     }
 
@@ -144,7 +146,7 @@
     /* Quick Access Bar */
     .quick-access-panel {
       background: var(--white);
-      border: 1px solid var(--slate-200);
+      border: 1px solid var(--border-beige);
       border-radius: var(--radius);
       padding: 16px 20px;
       margin-bottom: 24px;
@@ -182,16 +184,16 @@
       border: 1px solid transparent;
     }
 
-    .chip-atendimento { background: #eff6ff; color: #1d4ed8; border-color: #bfdbfe; }
-    .chip-atendimento:hover { background: #dbeafe; }
+    .chip-atendimento { background: #e0f2fe; color: #0369a1; border-color: #bae6fd; }
+    .chip-atendimento:hover { background: #bae6fd; }
     .chip-triagem     { background: #fef3c7; color: #b45309; border-color: #fde68a; }
     .chip-triagem:hover     { background: #fde68a; }
-    .chip-medico      { background: #f5f3ff; color: #6d28d9; border-color: #ddd6fe; }
-    .chip-medico:hover      { background: #ede9fe; }
+    .chip-medico      { background: #f0f4f8; color: #334155; border-color: #cbd5e1; }
+    .chip-medico:hover      { background: #e2e8f0; }
     .chip-medicacoes  { background: #ecfdf5; color: #047857; border-color: #a7f3d0; }
     .chip-medicacoes:hover  { background: #d1fae5; }
-    .chip-tv          { background: #f0fdf4; color: #15803d; border-color: #bbf7d0; }
-    .chip-tv:hover          { background: #dcfce7; }
+    .chip-tv          { background: #f5f3ff; color: #6d28d9; border-color: #ddd6fe; }
+    .chip-tv:hover          { background: #ede9fe; }
 
     /* Dashboard Layout Grid */
     .dashboard-grid {
@@ -211,15 +213,15 @@
     .card {
       background: var(--white);
       border-radius: var(--radius);
-      border: 1px solid var(--slate-200);
+      border: 1px solid var(--border-beige);
       box-shadow: var(--shadow-sm);
       overflow: hidden;
     }
 
     .card-header {
       padding: 18px 22px;
-      border-bottom: 1px solid var(--slate-200);
-      background: #fafafa;
+      border-bottom: 1px solid var(--border-beige);
+      background: #faf8f5;
       display: flex;
       justify-content: space-between;
       align-items: center;
@@ -259,7 +261,7 @@
     .form-control {
       width: 100%;
       padding: 11px 14px;
-      border: 1.5px solid var(--slate-200);
+      border: 1.5px solid var(--border-beige);
       border-radius: 8px;
       font-size: 14px;
       font-family: inherit;
@@ -271,7 +273,7 @@
     .form-control:focus {
       outline: none;
       border-color: var(--primary);
-      box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+      box-shadow: 0 0 0 3px rgba(2, 132, 199, 0.15);
     }
 
     .input-password-wrapper {
@@ -301,7 +303,8 @@
     .sector-preview-box {
       margin-top: 8px;
       padding: 10px 14px;
-      background: var(--slate-100);
+      background: var(--bg-cream);
+      border: 1px solid var(--border-beige);
       border-radius: 8px;
       font-size: 12px;
       color: var(--slate-600);
@@ -325,7 +328,7 @@
       justify-content: center;
       gap: 8px;
       transition: all 0.2s;
-      box-shadow: 0 4px 12px rgba(37, 99, 235, 0.25);
+      box-shadow: 0 4px 12px rgba(2, 132, 199, 0.25);
     }
 
     .btn-submit:hover {
@@ -350,9 +353,10 @@
     .search-input {
       flex: 1;
       padding: 10px 14px;
-      border: 1.5px solid var(--slate-200);
+      border: 1.5px solid var(--border-beige);
       border-radius: 8px;
       font-size: 14px;
+      background: var(--white);
     }
 
     .search-input:focus {
@@ -361,7 +365,8 @@
     }
 
     .count-badge {
-      background: var(--slate-100);
+      background: var(--bg-cream);
+      border: 1px solid var(--border-beige);
       color: var(--slate-700);
       font-size: 12px;
       font-weight: 700;
@@ -382,25 +387,25 @@
     }
 
     .users-table th {
-      background: #f8fafc;
+      background: #faf8f5;
       padding: 12px 14px;
       font-size: 12px;
       font-weight: 700;
       text-transform: uppercase;
       letter-spacing: 0.5px;
       color: var(--slate-400);
-      border-bottom: 1.5px solid var(--slate-200);
+      border-bottom: 1.5px solid var(--border-beige);
     }
 
     .users-table td {
       padding: 14px;
-      border-bottom: 1px solid var(--slate-100);
+      border-bottom: 1px solid var(--border-beige);
       font-size: 14px;
       vertical-align: middle;
     }
 
     .users-table tr:hover td {
-      background: #f8fafc;
+      background: #fdfbf7;
     }
 
     .user-profile {
@@ -413,7 +418,7 @@
       width: 36px;
       height: 36px;
       border-radius: 8px;
-      background: linear-gradient(135deg, #3b82f6 0%, #1d4ed8 100%);
+      background: linear-gradient(135deg, #0284c7 0%, #0369a1 100%);
       color: var(--white);
       display: flex;
       align-items: center;
@@ -424,7 +429,7 @@
     }
 
     .user-avatar.admin-avatar {
-      background: linear-gradient(135deg, #ec4899 0%, #be185d 100%);
+      background: linear-gradient(135deg, #0f172a 0%, #334155 100%);
     }
 
     .user-name {
@@ -450,12 +455,12 @@
       font-weight: 600;
     }
 
-    .badge-atendimento { background: #dbeafe; color: #1e40af; }
+    .badge-atendimento { background: #e0f2fe; color: #0369a1; }
     .badge-triagem     { background: #fef3c7; color: #92400e; }
-    .badge-medico      { background: #ede9fe; color: #5b21b6; }
+    .badge-medico      { background: #f1f5f9; color: #334155; }
     .badge-medicacoes  { background: #d1fae5; color: #065f46; }
-    .badge-tv          { background: #dcfce7; color: #166534; }
-    .badge-admin       { background: #fce7f3; color: #9d174d; }
+    .badge-tv          { background: #ede9fe; color: #5b21b6; }
+    .badge-admin       { background: #e2e8f0; color: #1e293b; }
 
     /* Action Buttons in table */
     .actions-cell {
@@ -465,8 +470,8 @@
     }
 
     .btn-action {
-      background: var(--slate-100);
-      border: 1px solid var(--slate-200);
+      background: var(--bg-cream);
+      border: 1px solid var(--border-beige);
       color: var(--slate-700);
       padding: 6px 10px;
       border-radius: 6px;
@@ -482,7 +487,7 @@
 
     .btn-action:hover {
       background: var(--primary-light);
-      border-color: #bfdbfe;
+      border-color: #bae6fd;
       color: var(--primary-dark);
     }
 
@@ -511,7 +516,8 @@
       font-family: monospace;
       font-size: 13px;
       color: var(--slate-700);
-      background: var(--slate-100);
+      background: var(--bg-cream);
+      border: 1px solid var(--border-beige);
       padding: 4px 8px;
       border-radius: 4px;
       display: inline-flex;
