@@ -173,34 +173,30 @@
   </div>
 
   <script>
-    // 1. Cadastrar usuário ao enviar o formulário
-    document.getElementById("formUsuario").addEventListener
-      ("submit",
-        function (e) {
-          e.preventDefault();
+    document.getElementById("formUsuario").addEventListener("submit", function (e) {
+      e.preventDefault();
 
-          const usuario = document.getElementById("usuario").value;
-          const senha = document.getElementById("senha").value;
-          const tipo = document.getElementById("tipo").value;
+      const usuario = document.getElementById("usuario").value;
+      const senha = document.getElementById("senha").value;
+      const tipo = document.getElementById("tipo").value;
 
-          fetch("/usuarios", {
-            method: "POST",
-            headers: { "Content-Type": "application/json" },
-            body: JSON.stringify({ usuario, senha, tipo })
-          })
-            .then(res => res.json())
-            .then(dados => {
-              if (dados.erro) {
-                alert("Erro: " + dados.erro);
-              } else {
-                alert("Usuário cadastrado com sucesso!");
-                document.getElementById("formUsuario").reset();
-                carregarUsuarios();
-              }
-            });
+      fetch("/usuarios", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ usuario, senha, tipo })
+      })
+        .then(res => res.json())
+        .then(dados => {
+          if (dados.erro) {
+            alert("Erro: " + dados.erro);
+          } else {
+            alert("Usuário cadastrado com sucesso!");
+            document.getElementById("formUsuario").reset();
+            carregarUsuarios();
+          }
         });
+    });
 
-    // 2. Carregar e listar os usuários cadastrados
     function carregarUsuarios() {
       fetch("/usuarios")
         .then(res => res.json())
@@ -219,7 +215,6 @@
         });
     }
 
-    // Carrega a lista automaticamente ao abrir a página
     carregarUsuarios();
   </script>
 
